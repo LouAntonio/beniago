@@ -1,4 +1,7 @@
+import { useTranslation } from 'react-i18next';
+
 export default function Footer() {
+	const { t } = useTranslation();
 	const year = new Date().getFullYear();
 
 	return (
@@ -10,7 +13,7 @@ export default function Footer() {
 				<div className="container py-5">
 					<div className="row g-5">
 						<div className="col-12 text-center">
-							<p>Sede</p>
+							<p>{t('footer.headquarters')}</p>
 							<img
 								src="/img/flags/ao.png"
 								style={{
@@ -20,9 +23,8 @@ export default function Footer() {
 								}}
 							/>
 							<p className="mb-2">
-								<i className="fa fa-map-marker-alt me-3"></i>Rua
-								Major Marcelino Dias, Maculusso, Ed. Santa
-								Marta, 6º Andar, Luanda - Angola
+								<i className="fa fa-map-marker-alt me-3"></i>
+								{t('footer.address')}
 							</p>
 						</div>
 					</div>
@@ -36,10 +38,10 @@ export default function Footer() {
 						<a className="" href="#">
 							Beniago Internacional
 						</a>{' '}
-						{year} - Todos os Direitos Reservados
+						{year} - {t('footer.copyright')}
 					</p>
 					<p>
-						Desenvolvido por{' '}
+						{t('footer.developedBy')}{' '}
 						<a href="https://www.louantonio.me/" target="_blank">
 							Lourenço António
 						</a>
@@ -55,46 +57,49 @@ export default function Footer() {
 			</a>
 
 			<script>{`
-        const typedText = document.querySelector(".typed-text");
-        const cursor = document.querySelector(".cursor");
+				const typedText = document.querySelector(".typed-text");
+				const cursor = document.querySelector(".cursor");
 
-        const textArray = ["Rua Major Marcelino Dias, Luanda - Angola", "Av. Engenheiro Arantes 1900-221, Lisboa - Portugal"];
+				const textArray = [
+					"${t('topbar.address1')}",
+					"${t('topbar.address2')}"
+				];
 
-        let textArrayIndex = 0;
-        let charIndex = 0;
+				let textArrayIndex = 0;
+				let charIndex = 0;
 
-        const erase = () => {
-          if (charIndex > 0) {
-            cursor.classList.remove('blink');
-            typedText.textContent = textArray[textArrayIndex].slice(0, charIndex - 1);
-            charIndex--;
-            setTimeout(erase, 80);
-          } else {
-            cursor.classList.add('blink');
-            textArrayIndex++;
-            if (textArrayIndex > textArray.length - 1) {
-              textArrayIndex = 0;
-            }
-            setTimeout(type, 1000);
-          }
-        }
+				const erase = () => {
+					if (charIndex > 0) {
+						cursor.classList.remove('blink');
+						typedText.textContent = textArray[textArrayIndex].slice(0, charIndex - 1);
+						charIndex--;
+						setTimeout(erase, 80);
+					} else {
+						cursor.classList.add('blink');
+						textArrayIndex++;
+						if (textArrayIndex > textArray.length - 1) {
+							textArrayIndex = 0;
+						}
+						setTimeout(type, 1000);
+					}
+				}
 
-        const type = () => {
-          if (charIndex <= textArray[textArrayIndex].length - 1) {
-            cursor.classList.remove('blink');
-            typedText.textContent += textArray[textArrayIndex].charAt(charIndex);
-            charIndex++;
-            setTimeout(type, 120);
-          } else {
-            cursor.classList.add('blink');
-            setTimeout(erase, 1000);
-          }
-        }
+				const type = () => {
+					if (charIndex <= textArray[textArrayIndex].length - 1) {
+						cursor.classList.remove('blink');
+						typedText.textContent += textArray[textArrayIndex].charAt(charIndex);
+						charIndex++;
+						setTimeout(type, 120);
+					} else {
+						cursor.classList.add('blink');
+						setTimeout(erase, 1000);
+					}
+				}
 
-        document.addEventListener("DOMContentLoaded", () => {
-          type();
-        })
-      `}</script>
+				document.addEventListener("DOMContentLoaded", () => {
+					type();
+				})
+			`}</script>
 		</>
 	);
 }

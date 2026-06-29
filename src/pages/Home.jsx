@@ -1,7 +1,10 @@
+import { useTranslation } from 'react-i18next';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 
 export default function Home() {
+	const { t } = useTranslation();
 	useDocumentTitle('Beniago Internacional');
+
 	return (
 		<>
 			<div
@@ -25,8 +28,22 @@ export default function Home() {
 									<div className="row justify-content-start">
 										<div className="col-lg-8">
 											<h1 className="display-4 mb-4 animated slideInDown d-none">
-												O seu Parceiro de Confiança
+												{t('hero.title')}
 											</h1>
+											<a
+												href={`tel:${t('hero.phone').replace(/\s/g, '')}`}
+												className="btn btn-primary py-2 px-4 animated slideInDown bv"
+												style={{
+													position: 'absolute',
+													right: '14vw',
+													bottom: '20vh',
+													borderWidth: '2px',
+													fontWeight: 800,
+												}}
+											>
+												<i className="fa fa-phone-alt me-2"></i>
+												{t('hero.phone')}
+											</a>
 											<a
 												href="/sobre/"
 												className="btn btn-primary py-3 px-5 animated slideInDown bv"
@@ -38,7 +55,7 @@ export default function Home() {
 													fontWeight: 800,
 												}}
 											>
-												Saiba Mais
+												{t('hero.cta')}
 											</a>
 										</div>
 									</div>
@@ -56,7 +73,9 @@ export default function Home() {
 							className="carousel-control-prev-icon"
 							aria-hidden="true"
 						></span>
-						<span className="visually-hidden">Anterior</span>
+						<span className="visually-hidden">
+							{t('carousel.prev')}
+						</span>
 					</button>
 					<button
 						className="carousel-control-next"
@@ -68,7 +87,9 @@ export default function Home() {
 							className="carousel-control-next-icon"
 							aria-hidden="true"
 						></span>
-						<span className="visually-hidden">Seguinte</span>
+						<span className="visually-hidden">
+							{t('carousel.next')}
+						</span>
 					</button>
 				</div>
 			</div>
@@ -90,24 +111,13 @@ export default function Home() {
 							data-wow-delay="0.3s"
 						>
 							<p className="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">
-								BENIAGO INTERNACIONAL
+								{t('home.about.badge')}
 							</p>
 							<h1 className="display-5 mb-4">
-								O seu Parceiro de Confiança
+								{t('home.about.title')}
 							</h1>
-							<p className="mb-4">
-								A Beniago Internacional é uma empresa sediada em
-								Angola e que está preparada e qualificada na
-								área da saúde , Integramos profissionais que
-								reúnem qualificação comprovada , experiencia que
-								lhes confere senioridade e qualidade técnica ,
-								em diversas áreas técnicas.
-							</p>
-							<p className="mb-4">
-								Aos nossos clientes proporcionamos um serviço de
-								grande profissionalismo , cujo objetivo
-								principal se centra na qualidade e na segurança.
-							</p>
+							<p className="mb-4">{t('home.about.desc1')}</p>
+							<p className="mb-4">{t('home.about.desc2')}</p>
 							<div className="border rounded p-4">
 								<nav>
 									<div
@@ -125,7 +135,7 @@ export default function Home() {
 											aria-controls="nav-story"
 											aria-selected="true"
 										>
-											Missão
+											{t('tabs.mission')}
 										</button>
 										<button
 											className="nav-link fw-semi-bold"
@@ -137,7 +147,7 @@ export default function Home() {
 											aria-controls="nav-mission"
 											aria-selected="false"
 										>
-											Visão
+											{t('tabs.vision')}
 										</button>
 										<button
 											className="nav-link fw-semi-bold"
@@ -149,7 +159,7 @@ export default function Home() {
 											aria-controls="nav-vision"
 											aria-selected="false"
 										>
-											Valores
+											{t('tabs.values')}
 										</button>
 									</div>
 								</nav>
@@ -163,15 +173,7 @@ export default function Home() {
 										role="tabpanel"
 										aria-labelledby="nav-story-tab"
 									>
-										<p>
-											Nossa missão é de oferecer soluções
-											inovadoras e personalizadas para as
-											necessidades dos nossos clientes,
-											atuando com ética e responsabilidade
-											social, e ser a escolha preferencial
-											dos clientes que buscam serviços de
-											alta qualidade.
-										</p>
+										<p>{t('tabs.missionText')}</p>
 									</div>
 									<div
 										className="tab-pane fade"
@@ -179,17 +181,7 @@ export default function Home() {
 										role="tabpanel"
 										aria-labelledby="nav-mission-tab"
 									>
-										<p>
-											Nossa visão é que possamos ser
-											reconhecidos como uma empresa líder
-											em qualidade, ser um empregador de
-											referência, oferecendo aos nossos
-											colaboradores oportunidades de
-											crescimento e desenvolvimento
-											profissional, e acima de tudo
-											contribuir para o desenvolvimento
-											sustentável de Angola.
-										</p>
+										<p>{t('tabs.visionText')}</p>
 									</div>
 									<div
 										className="tab-pane fade"
@@ -199,10 +191,11 @@ export default function Home() {
 									>
 										<p>
 											<ul>
-												<li>Rigor</li>
-												<li>Confiança</li>
-												<li>Dedicação</li>
-												<li>Compromisso</li>
+												{t('tabs.valuesList').map(
+													(val, i) => (
+														<li key={i}>{val}</li>
+													),
+												)}
 											</ul>
 										</p>
 									</div>
@@ -225,10 +218,15 @@ export default function Home() {
 											<i className="fa fa-star text-white"></i>
 										</div>
 										<div className="ps-3">
-											<h4>Produtos de Prestígio</h4>
+											<h4>
+												{t(
+													'home.about.features.prestige.title',
+												)}
+											</h4>
 											<span>
-												As marcas mais idóneas do
-												mercado
+												{t(
+													'home.about.features.prestige.desc',
+												)}
 											</span>
 										</div>
 										<div className="border-end d-none d-lg-block"></div>
@@ -246,10 +244,15 @@ export default function Home() {
 											<i className="fa fa-users text-white"></i>
 										</div>
 										<div className="ps-3">
-											<h4>Equipa Dedicada</h4>
+											<h4>
+												{t(
+													'home.about.features.team.title',
+												)}
+											</h4>
 											<span>
-												Com paixão e entrega, superamos
-												qualquer desafio
+												{t(
+													'home.about.features.team.desc',
+												)}
 											</span>
 										</div>
 										<div className="border-end d-none d-lg-block"></div>
@@ -270,10 +273,15 @@ export default function Home() {
 											></i>
 										</div>
 										<div className="ps-3">
-											<h4>Suporte Garantido</h4>
+											<h4>
+												{t(
+													'home.about.features.support.title',
+												)}
+											</h4>
 											<span>
-												Estaremos consigo sempre que
-												precisar
+												{t(
+													'home.about.features.support.desc',
+												)}
 											</span>
 										</div>
 									</div>
@@ -299,7 +307,7 @@ export default function Home() {
 								97
 							</h1>
 							<span className="fs-5 text-white">
-								Clientes Satisfeitos
+								{t('home.counters.clients')}
 							</span>
 							<hr className="bg-white w-25 mx-auto mb-0" />
 						</div>
@@ -315,7 +323,7 @@ export default function Home() {
 								35
 							</h1>
 							<span className="fs-5 text-white">
-								Projectos Realizados
+								{t('home.counters.projects')}
 							</span>
 							<hr className="bg-white w-25 mx-auto mb-0" />
 						</div>
@@ -331,7 +339,7 @@ export default function Home() {
 								15
 							</h1>
 							<span className="fs-5 text-white">
-								Funcionários Dedicados
+								{t('home.counters.employees')}
 							</span>
 							<hr className="bg-white w-25 mx-auto mb-0" />
 						</div>
@@ -347,22 +355,10 @@ export default function Home() {
 							data-wow-delay="0.1s"
 						>
 							<p className="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">
-								Porquê nos Escolher!
+								{t('home.whyUs.badge')}
 							</p>
-							<h3 className="mb-4">
-								Algumas razões para escolher nossos serviços
-							</h3>
-							<p className="mb-4">
-								Em nossa organização, acreditamos que existem
-								certos elementos fundamentais que nos permitem
-								fornecer um serviço excepcional. Estes
-								elementos, estão profundamente enraizados em
-								tudo o que fazemos. Eles são a força motriz por
-								trás de nossa capacidade de atender às suas
-								necessidades de maneira eficaz e eficiente, e
-								são a razão pela qual continuamos a superar as
-								expectativas em todas as vezes
-							</p>
+							<h3 className="mb-4">{t('home.whyUs.title')}</h3>
+							<p className="mb-4">{t('home.whyUs.desc')}</p>
 						</div>
 						<div className="col-lg-6">
 							<div className="row g-4 align-items-center">
@@ -375,14 +371,14 @@ export default function Home() {
 											<div className="feature-box border rounded p-4">
 												<i className="fa fa-check fa-3x text-primary mb-3"></i>
 												<h4 className="mb-3">
-													Serviços de Qualidade
+													{t(
+														'home.whyUs.items.quality.title',
+													)}
 												</h4>
 												<p className="mb-3">
-													Nos esforçamos para oferecer
-													soluções excepcionais que
-													atendem e superam as
-													expectativas dos nossos
-													clientes
+													{t(
+														'home.whyUs.items.quality.desc',
+													)}
 												</p>
 											</div>
 										</div>
@@ -393,12 +389,14 @@ export default function Home() {
 											<div className="feature-box border rounded p-4">
 												<i className="fa fa-check fa-3x text-primary mb-3"></i>
 												<h4 className="mb-3">
-													Equipe de Profissionais
+													{t(
+														'home.whyUs.items.professionals.title',
+													)}
 												</h4>
 												<p className="mb-3">
-													Somos capazes de superar
-													qualquer desafio e alcançar
-													excelência
+													{t(
+														'home.whyUs.items.professionals.desc',
+													)}
 												</p>
 											</div>
 										</div>
@@ -411,12 +409,14 @@ export default function Home() {
 									<div className="feature-box border rounded p-4">
 										<i className="fa fa-check fa-3x text-primary mb-3"></i>
 										<h4 className="mb-3">
-											Excelência Garantida
+											{t(
+												'home.whyUs.items.excellence.title',
+											)}
 										</h4>
 										<p className="mb-3">
-											Você pode confiar em nós para
-											entregar resultados de alta
-											qualidade em todas as vezes
+											{t(
+												'home.whyUs.items.excellence.desc',
+											)}
 										</p>
 									</div>
 								</div>
@@ -441,10 +441,10 @@ export default function Home() {
 									style={{ maxWidth: '600px' }}
 								>
 									<p className="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">
-										Fale Connosco
+										{t('home.form.badge')}
 									</p>
 									<h3 className="mb-5">
-										Precisa de um Orçamento? Fale Connosco
+										{t('home.form.title')}
 									</h3>
 								</div>
 								<form
@@ -463,7 +463,9 @@ export default function Home() {
 												data-form-input
 												required
 											/>
-											<label htmlFor="name">Nome</label>
+											<label htmlFor="name">
+												{t('home.form.name')}
+											</label>
 										</div>
 									</div>
 									<div className="col-sm-6">
@@ -477,7 +479,9 @@ export default function Home() {
 												data-form-input
 												required
 											/>
-											<label htmlFor="mail">Email</label>
+											<label htmlFor="mail">
+												{t('home.form.email')}
+											</label>
 										</div>
 									</div>
 									<div className="col-sm-6">
@@ -492,7 +496,7 @@ export default function Home() {
 												required
 											/>
 											<label htmlFor="mobile">
-												Telefone
+												{t('home.form.phone')}
 											</label>
 										</div>
 									</div>
@@ -506,27 +510,25 @@ export default function Home() {
 												data-form-input
 												className="form-select"
 											>
-												<option
-													value=""
-													disabled
-													selected
-												>
-													Selecione o Ramo
+												<option value="" disabled selected>
+													{t('home.form.selectRamo')}
 												</option>
 												<option value="Equipamentos">
-													Equipamentos
+													{t('home.form.options.equipamentos')}
 												</option>
 												<option value="Consumíveis">
-													Consumíveis
+													{t('home.form.options.consumiveis')}
 												</option>
 												<option value="Medicamentos">
-													Medicamentos
+													{t('home.form.options.medicamentos')}
 												</option>
 												<option value="Mobiliário Hospitalar">
-													Mobiliário Hospitalar
+													{t('home.form.options.mobiliario')}
 												</option>
 											</select>
-											<label htmlFor="ramo">Ramo</label>
+											<label htmlFor="ramo">
+												{t('home.form.ramoLabel')}
+											</label>
 										</div>
 									</div>
 									<div className="col-12">
@@ -539,7 +541,9 @@ export default function Home() {
 												placeholder="Your's Entreprises NIF"
 												data-form-input
 											/>
-											<label htmlFor="nif">NIF</label>
+											<label htmlFor="nif">
+												{t('home.form.nif')}
+											</label>
 										</div>
 									</div>
 									<div className="col-12">
@@ -554,7 +558,7 @@ export default function Home() {
 												required
 											></textarea>
 											<label htmlFor="message">
-												Mensagem
+												{t('home.form.message')}
 											</label>
 										</div>
 									</div>
@@ -572,7 +576,7 @@ export default function Home() {
 											type="button"
 											disabled
 										>
-											Enviar
+											{t('home.form.submit')}
 										</button>
 									</div>
 								</form>
@@ -590,11 +594,9 @@ export default function Home() {
 						style={{ maxWidth: '600px' }}
 					>
 						<p className="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">
-							Áreas de Negócio
+							{t('home.areas.badge')}
 						</p>
-						<h3 className="mb-5">
-							Conheça nossos áreas de atuação
-						</h3>
+						<h3 className="mb-5">{t('home.areas.title')}</h3>
 					</div>
 					<div className="row justify-content-center">
 						<div className="col-sm-6 col-md-3 mb-2">
@@ -605,13 +607,15 @@ export default function Home() {
 										alt=""
 									/>
 								</div>
-								<div className="card__subtitle">Ramo</div>
+								<div className="card__subtitle">
+									{t('home.areas.subtitle')}
+								</div>
 								<div className="card__wrapper">
 									<a
 										href="/medicamentos/"
 										className="card__title"
 									>
-										Medicamentos
+										{t('home.form.options.medicamentos')}
 									</a>
 								</div>
 							</div>
@@ -624,13 +628,15 @@ export default function Home() {
 										alt=""
 									/>
 								</div>
-								<div className="card__subtitle">Ramo</div>
+								<div className="card__subtitle">
+									{t('home.areas.subtitle')}
+								</div>
 								<div className="card__wrapper">
 									<a
 										href="/equipamentos/"
 										className="card__title"
 									>
-										Equipamentos
+										{t('home.form.options.equipamentos')}
 									</a>
 								</div>
 							</div>
@@ -643,13 +649,15 @@ export default function Home() {
 										alt=""
 									/>
 								</div>
-								<div className="card__subtitle">Ramo</div>
+								<div className="card__subtitle">
+									{t('home.areas.subtitle')}
+								</div>
 								<div className="card__wrapper">
 									<a
 										href="/consumiveis/"
 										className="card__title"
 									>
-										Consumíveis
+										{t('home.form.options.consumiveis')}
 									</a>
 								</div>
 							</div>
@@ -662,13 +670,15 @@ export default function Home() {
 										alt=""
 									/>
 								</div>
-								<div className="card__subtitle">Ramo</div>
+								<div className="card__subtitle">
+									{t('home.areas.subtitle')}
+								</div>
 								<div className="card__wrapper">
 									<a
 										href="/mobiliario_escritorio/"
 										className="card__title"
 									>
-										Mobiliário Hospitalar
+										{t('home.form.options.mobiliario')}
 									</a>
 								</div>
 							</div>

@@ -1,7 +1,10 @@
+import { useTranslation } from 'react-i18next';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 
 export default function Sobre() {
-	useDocumentTitle('Quem Somos | Beniago Internacional');
+	const { t } = useTranslation();
+	useDocumentTitle(t('sobre.title') + ' | Beniago Internacional');
+
 	return (
 		<>
 			<div
@@ -10,18 +13,18 @@ export default function Sobre() {
 			>
 				<div className="container">
 					<h1 className="display-3 mb-4 animated slideInDown">
-						Quem Somos
+						{t('sobre.title')}
 					</h1>
 					<nav aria-label="breadcrumb animated slideInDown">
 						<ol className="breadcrumb mb-0">
 							<li className="breadcrumb-item">
-								<a href="/">Home</a>
+								<a href="/">{t('breadcrumb.home')}</a>
 							</li>
 							<li
 								className="breadcrumb-item active"
 								aria-current="page"
 							>
-								Quem Somos
+								{t('sobre.title')}
 							</li>
 						</ol>
 					</nav>
@@ -45,24 +48,13 @@ export default function Sobre() {
 							data-wow-delay="0.3s"
 						>
 							<p className="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">
-								BENIAGO INTERNACIONAL
+								{t('sobre.badge')}
 							</p>
 							<h1 className="display-5 mb-4">
-								O seu Parceiro de Confiança
+								{t('sobre.subtitle')}
 							</h1>
-							<p className="mb-4">
-								A Beniago Internacional é uma empresa sediada em
-								Angola e que está qualificada na área da saúde ,
-								Integramos profissionais que reúnem qualificação
-								comprovada , experiencia que lhes confere
-								senioridade e qualidade técnica , em diversas
-								áreas técnicas.
-							</p>
-							<p className="mb-4">
-								Aos nossos clientes proporcionamos um serviço de
-								grande profissionalismo , cujo objetivo
-								principal se centra na qualidade e na segurança.
-							</p>
+							<p className="mb-4">{t('sobre.desc1')}</p>
+							<p className="mb-4">{t('sobre.desc2')}</p>
 							<div className="border rounded p-4">
 								<nav>
 									<div
@@ -80,7 +72,7 @@ export default function Sobre() {
 											aria-controls="nav-story"
 											aria-selected="true"
 										>
-											Missão
+											{t('tabs.mission')}
 										</button>
 										<button
 											className="nav-link fw-semi-bold"
@@ -92,7 +84,7 @@ export default function Sobre() {
 											aria-controls="nav-mission"
 											aria-selected="false"
 										>
-											Visão
+											{t('tabs.vision')}
 										</button>
 										<button
 											className="nav-link fw-semi-bold"
@@ -104,7 +96,7 @@ export default function Sobre() {
 											aria-controls="nav-vision"
 											aria-selected="false"
 										>
-											Valores
+											{t('tabs.values')}
 										</button>
 									</div>
 								</nav>
@@ -118,15 +110,7 @@ export default function Sobre() {
 										role="tabpanel"
 										aria-labelledby="nav-story-tab"
 									>
-										<p>
-											Nossa missão é de oferecer soluções
-											inovadoras e personalizadas para as
-											necessidades dos nossos clientes,
-											atuando com ética e responsabilidade
-											social, e ser a escolha preferencial
-											dos clientes que buscam serviços de
-											alta qualidade.
-										</p>
+										<p>{t('tabs.missionText')}</p>
 									</div>
 									<div
 										className="tab-pane fade"
@@ -134,17 +118,7 @@ export default function Sobre() {
 										role="tabpanel"
 										aria-labelledby="nav-mission-tab"
 									>
-										<p>
-											Nossa visão é que possamos ser
-											reconhecidos como uma empresa líder
-											em qualidade, ser um empregador de
-											referência, oferecendo aos nossos
-											colaboradores oportunidades de
-											crescimento e desenvolvimento
-											profissional, e acima de tudo
-											contribuir para o desenvolvimento
-											sustentável de Angola.
-										</p>
+										<p>{t('tabs.visionText')}</p>
 									</div>
 									<div
 										className="tab-pane fade"
@@ -154,10 +128,11 @@ export default function Sobre() {
 									>
 										<p>
 											<ul>
-												<li>Rigor</li>
-												<li>Confiança</li>
-												<li>Dedicação</li>
-												<li>Compromisso</li>
+												{t('tabs.valuesList').map(
+													(val, i) => (
+														<li key={i}>{val}</li>
+													),
+												)}
 											</ul>
 										</p>
 									</div>
@@ -180,10 +155,15 @@ export default function Sobre() {
 											<i className="fa fa-star text-white"></i>
 										</div>
 										<div className="ps-3">
-											<h4>Produtos de Prestígio</h4>
+											<h4>
+												{t(
+													'home.about.features.prestige.title',
+												)}
+											</h4>
 											<span>
-												As marcas mais idóneas do
-												mercado
+												{t(
+													'home.about.features.prestige.desc',
+												)}
 											</span>
 										</div>
 										<div className="border-end d-none d-lg-block"></div>
@@ -201,10 +181,15 @@ export default function Sobre() {
 											<i className="fa fa-users text-white"></i>
 										</div>
 										<div className="ps-3">
-											<h4>Equipa Dedicada</h4>
+											<h4>
+												{t(
+													'home.about.features.team.title',
+												)}
+											</h4>
 											<span>
-												Com paixão e entrega, superamos
-												qualquer desafio
+												{t(
+													'home.about.features.team.desc',
+												)}
 											</span>
 										</div>
 										<div className="border-end d-none d-lg-block"></div>
@@ -225,10 +210,15 @@ export default function Sobre() {
 											></i>
 										</div>
 										<div className="ps-3">
-											<h4>Suporte Garantido</h4>
+											<h4>
+												{t(
+													'home.about.features.support.title',
+												)}
+											</h4>
 											<span>
-												Estaremos consigo sempre que
-												precisar
+												{t(
+													'home.about.features.support.desc',
+												)}
 											</span>
 										</div>
 									</div>

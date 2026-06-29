@@ -1,4 +1,8 @@
+import { useTranslation } from 'react-i18next';
+
 export default function RamoProduto({ titulo, descricao }) {
+	const { t } = useTranslation();
+
 	return (
 		<>
 			<div
@@ -12,10 +16,10 @@ export default function RamoProduto({ titulo, descricao }) {
 					<nav aria-label="breadcrumb animated slideInDown">
 						<ol className="breadcrumb mb-0">
 							<li className="breadcrumb-item">
-								<a href="/">Home</a>
+								<a href="/">{t('breadcrumb.home')}</a>
 							</li>
 							<li className="breadcrumb-item">
-								<a href="/#ramos">Áreas de Negócio</a>
+								<a href="/#ramos">{t('ramo.breadcrumb')}</a>
 							</li>
 							<li
 								className="breadcrumb-item active"
@@ -39,11 +43,7 @@ export default function RamoProduto({ titulo, descricao }) {
 								{titulo}
 							</p>
 							<p className="mb-4">{descricao}</p>
-							<p className="mb-4">
-								Aos nossos clientes proporcionamos um serviço de
-								grande profissionalismo , cujo objetivo
-								principal se centra na qualidade e na segurança.
-							</p>
+							<p className="mb-4">{t('ramo.desc2')}</p>
 							<div className="border rounded p-4">
 								<nav>
 									<div
@@ -61,7 +61,7 @@ export default function RamoProduto({ titulo, descricao }) {
 											aria-controls="nav-story"
 											aria-selected="true"
 										>
-											Missão
+											{t('tabs.mission')}
 										</button>
 										<button
 											className="nav-link fw-semi-bold"
@@ -73,7 +73,7 @@ export default function RamoProduto({ titulo, descricao }) {
 											aria-controls="nav-mission"
 											aria-selected="false"
 										>
-											Visão
+											{t('tabs.vision')}
 										</button>
 										<button
 											className="nav-link fw-semi-bold"
@@ -85,7 +85,7 @@ export default function RamoProduto({ titulo, descricao }) {
 											aria-controls="nav-vision"
 											aria-selected="false"
 										>
-											Valores
+											{t('tabs.values')}
 										</button>
 									</div>
 								</nav>
@@ -99,15 +99,7 @@ export default function RamoProduto({ titulo, descricao }) {
 										role="tabpanel"
 										aria-labelledby="nav-story-tab"
 									>
-										<p>
-											Nossa missão é de oferecer soluções
-											inovadoras e personalizadas para as
-											necessidades dos nossos clientes,
-											atuando com ética e responsabilidade
-											social, e ser a escolha preferencial
-											dos clientes que buscam serviços de
-											alta qualidade.
-										</p>
+										<p>{t('tabs.missionText')}</p>
 									</div>
 									<div
 										className="tab-pane fade"
@@ -115,17 +107,7 @@ export default function RamoProduto({ titulo, descricao }) {
 										role="tabpanel"
 										aria-labelledby="nav-mission-tab"
 									>
-										<p>
-											Nossa visão é que possamos ser
-											reconhecidos como uma empresa líder
-											em aualidade, ser um empregador de
-											referência, oferecendo aos nossos
-											colaboradores oportunidades de
-											crescimento e desenvolvimento
-											profissional, e acima de tudo
-											contribuir para o desenvolvimento
-											sustentável de Angola.
-										</p>
+										<p>{t('tabs.visionText')}</p>
 									</div>
 									<div
 										className="tab-pane fade"
@@ -135,10 +117,11 @@ export default function RamoProduto({ titulo, descricao }) {
 									>
 										<p>
 											<ul>
-												<li>Rigor</li>
-												<li>Confiança</li>
-												<li>Dedicação</li>
-												<li>Comprometimento</li>
+												{t('tabsRamo.valuesList').map(
+													(val, i) => (
+														<li key={i}>{val}</li>
+													),
+												)}
 											</ul>
 										</p>
 									</div>
@@ -157,7 +140,7 @@ export default function RamoProduto({ titulo, descricao }) {
 						style={{ maxWidth: '600px' }}
 					>
 						<p className="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">
-							Galeria
+							{t('ramo.gallery')}
 						</p>
 					</div>
 					<div className="row galeria">

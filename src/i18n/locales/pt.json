@@ -1,0 +1,156 @@
+{
+	"nav": {
+		"home": "Home",
+		"about": "Quem Somos",
+		"commitment": "Compromisso",
+		"facilities": "Instalações",
+		"team": "Equipa",
+		"partners": "Parceiros",
+		"catalog": "Catálogo",
+		"contact": "Contacto"
+	},
+	"topbar": {
+		"welcome": "Benvindo à Beniago Internacional",
+		"address1": "Rua Major Marcelino Dias, Luanda - Angola",
+		"address2": "Av. Engenheiro Arantes 1900-221, Lisboa - Portugal"
+	},
+	"hero": {
+		"title": "O seu Parceiro de Confiança",
+		"cta": "Saiba Mais",
+		"phone": "949 410 976"
+	},
+	"home": {
+		"about": {
+			"badge": "BENIAGO INTERNACIONAL",
+			"title": "O seu Parceiro de Confiança",
+			"desc1": "A Beniago Internacional é uma empresa sediada em Angola e que está preparada e qualificada na área da saúde , Integramos profissionais que reúnem qualificação comprovada , experiencia que lhes confere senioridade e qualidade técnica , em diversas áreas técnicas.",
+			"desc2": "Aos nossos clientes proporcionamos um serviço de grande profissionalismo , cujo objetivo principal se centra na qualidade e na segurança.",
+			"features": {
+				"prestige": { "title": "Produtos de Prestígio", "desc": "As marcas mais idóneas do mercado" },
+				"team": { "title": "Equipa Dedicada", "desc": "Com paixão e entrega, superamos qualquer desafio" },
+				"support": { "title": "Suporte Garantido", "desc": "Estaremos consigo sempre que precisar" }
+			}
+		},
+		"counters": {
+			"clients": "Clientes Satisfeitos",
+			"projects": "Projectos Realizados",
+			"employees": "Funcionários Dedicados"
+		},
+		"whyUs": {
+			"badge": "Porquê nos Escolher!",
+			"title": "Algumas razões para escolher nossos serviços",
+			"desc": "Em nossa organização, acreditamos que existem certos elementos fundamentais que nos permitem fornecer um serviço excepcional. Estes elementos, estão profundamente enraizados em tudo o que fazemos. Eles são a força motriz por trás de nossa capacidade de atender às suas necessidades de maneira eficaz e eficiente, e são a razão pela qual continuamos a superar as expectativas em todas as vezes",
+			"items": {
+				"quality": { "title": "Serviços de Qualidade", "desc": "Nos esforçamos para oferecer soluções excepcionais que atendem e superam as expectativas dos nossos clientes" },
+				"professionals": { "title": "Equipe de Profissionais", "desc": "Somos capazes de superar qualquer desafio e alcançar excelência" },
+				"excellence": { "title": "Excelência Garantida", "desc": "Você pode confiar em nós para entregar resultados de alta qualidade em todas as vezes" }
+			}
+		},
+		"form": {
+			"badge": "Fale Connosco",
+			"title": "Precisa de um Orçamento? Fale Connosco",
+			"name": "Nome",
+			"email": "Email",
+			"phone": "Telefone",
+			"selectRamo": "Selecione o Ramo",
+			"ramoLabel": "Ramo",
+			"nif": "NIF",
+			"message": "Mensagem",
+			"submit": "Enviar",
+			"options": {
+				"equipamentos": "Equipamentos",
+				"consumiveis": "Consumíveis",
+				"medicamentos": "Medicamentos",
+				"mobiliario": "Mobiliário Hospitalar"
+			}
+		},
+		"areas": {
+			"badge": "Áreas de Negócio",
+			"title": "Conheça nossos áreas de atuação",
+			"subtitle": "Ramo"
+		}
+	},
+	"sobre": {
+		"title": "Quem Somos",
+		"badge": "BENIAGO INTERNACIONAL",
+		"subtitle": "O seu Parceiro de Confiança",
+		"desc1": "A Beniago Internacional é uma empresa sediada em Angola e que está qualificada na área da saúde , Integramos profissionais que reúnem qualificação comprovada , experiencia que lhes confere senioridade e qualidade técnica , em diversas áreas técnicas.",
+		"desc2": "Aos nossos clientes proporcionamos um serviço de grande profissionalismo , cujo objetivo principal se centra na qualidade e na segurança."
+	},
+	"parceiros": {
+		"title": "Parceiros",
+		"badge": "Nossos Parceiros",
+		"subtitle": "Conheça nossos Parceiros de negócio",
+		"desc": "Asseguramos a excelência dos produtos que comercializamos tambem pelas parcerias que estabelecemos criteriosamente com as mais prestigiadas e idóneas Empresas Multinacionais que se encontram nos mais elevados patamares no que respeita a Investigação e Desenvolvimento.",
+		"label": "Parceiro"
+	},
+	"contacto": {
+		"title": "Contacto",
+		"badge": "Entre em Contacto",
+		"subtitle": "Em caso de alguma dúvida não exite em falar connosco!",
+		"name": "Nome",
+		"phone": "Telefone",
+		"email": "Email",
+		"subject": "Assunto",
+		"messagePlaceholder": "Escreva uma mensagem",
+		"messageLabel": "Mensagem",
+		"submit": "Enviar"
+	},
+	"ramo": {
+		"breadcrumb": "Áreas de Negócio",
+		"desc2": "Aos nossos clientes proporcionamos um serviço de grande profissionalismo , cujo objetivo principal se centra na qualidade e na segurança.",
+		"gallery": "Galeria"
+	},
+	"tabs": {
+		"mission": "Missão",
+		"vision": "Visão",
+		"values": "Valores",
+		"missionText": "Nossa missão é de oferecer soluções inovadoras e personalizadas para as necessidades dos nossos clientes, atuando com ética e responsabilidade social, e ser a escolha preferencial dos clientes que buscam serviços de alta qualidade.",
+		"visionText": "Nossa visão é que possamos ser reconhecidos como uma empresa líder em qualidade, ser um empregador de referência, oferecendo aos nossos colaboradores oportunidades de crescimento e desenvolvimento profissional, e acima de tudo contribuir para o desenvolvimento sustentável de Angola.",
+		"valuesList": ["Rigor", "Confiança", "Dedicação", "Compromisso"]
+	},
+	"tabsRamo": {
+		"valuesList": ["Rigor", "Confiança", "Dedicação", "Comprometimento"]
+	},
+	"footer": {
+		"headquarters": "Sede",
+		"address": "Rua Major Marcelino Dias, Maculusso, Ed. Santa Marta, 6º Andar, Luanda - Angola",
+		"copyright": "Todos os Direitos Reservados",
+		"developedBy": "Desenvolvido por"
+	},
+	"compromisso": {
+		"title": "Compromisso",
+		"badge": "Nosso Compromisso",
+		"subtitle": "O nosso compromisso com a excelência",
+		"desc1": "Na Beniago Internacional, o nosso compromisso é com a qualidade, a ética e a satisfação dos nossos clientes. Trabalhamos incansavelmente para garantir que cada produto e serviço que oferecemos atende aos mais elevados padrões de excelência.",
+		"desc2": "Acreditamos que a confiança se constrói com transparência e dedicação. Por isso, mantemos uma comunicação aberta com todos os nossos parceiros e clientes, assegurando que cada passo do nosso trabalho é pautado pela integridade e pelo profissionalismo."
+	},
+	"instalacoes": {
+		"title": "Instalações",
+		"badge": "As Nossas Instalações",
+		"office": "Escritório",
+		"officeDesc": "Conheça as nossas modernas instalações de escritório, projetadas para oferecer o melhor ambiente de trabalho à nossa equipa.",
+		"warehouse": "Armazém",
+		"warehouseDesc": "O nosso armazém está equipado com a mais moderna tecnologia para garantir a melhor gestão e conservação dos produtos."
+	},
+	"equipa": {
+		"title": "Equipa",
+		"badge": "A Nossa Equipa",
+		"subtitle": "Conheça os profissionais que fazem a diferença",
+		"groupPhoto": "Foto da Equipa",
+		"members": [
+			{ "name": "Daniel Botuá", "role": "Secretário" },
+			{ "name": "Lucas Mendes", "role": "Auxiliar Administrativo" },
+			{ "name": "José João", "role": "Técnico de Montagem" },
+			{ "name": "Yuri Agistonho", "role": "Chefe de Logística" },
+			{ "name": "Membro Equipa", "role": "Função" }
+		]
+	},
+	"carousel": {
+		"prev": "Anterior",
+		"next": "Seguinte"
+	},
+	"breadcrumb": {
+		"home": "Home"
+	}
+}

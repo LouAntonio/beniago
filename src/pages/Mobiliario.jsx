@@ -1,12 +1,15 @@
+import { useTranslation } from 'react-i18next';
 import RamoProduto from './RamoProduto';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 
 export default function Mobiliario() {
-	useDocumentTitle('Mobiliário de Escritório | Beniago Internacional');
+	const { t } = useTranslation();
+	useDocumentTitle(t('home.form.options.mobiliario') + ' | Beniago Internacional');
+
 	return (
 		<RamoProduto
-			titulo="Mobiliário de Escritório"
-			descricao="A Beniago Internacional é uma empresa sediada em Angola e que está preparada e qualificada em diversas áreas , Integramos profissionais que reúnem qualificação comprovada , experiencia que lhes confere senioridade e qualidade técnica , em diversas áreas técnicas."
+			titulo={t('home.form.options.mobiliario')}
+			descricao={t('ramo.desc2')}
 		/>
 	);
 }

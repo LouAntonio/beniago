@@ -1,7 +1,21 @@
+import { useTranslation } from 'react-i18next';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 
+const parceiros = [
+	{ img: '/img/parceiros/origin.png', nome: 'ORIGIN PHARMA' },
+	{ img: '/img/parceiros/biobase.png', nome: 'BIOBASE' },
+	{ img: '/img/parceiros/bv.png', nome: 'BASTOS VIEGAS' },
+	{ img: '/img/parceiros/basi.png', nome: 'BASI' },
+	{ img: '/img/parceiros/labesfal.png', nome: 'LABESFAL' },
+	{ img: '/img/parceiros/mindray.png', nome: 'MINDRAY' },
+	{ img: '/img/parceiros/top_gloves.png', nome: 'TOP GLOVES' },
+	{ img: '/img/parceiros/bensaude.png', nome: 'BENSAÚDE' },
+];
+
 export default function Parceiros() {
-	useDocumentTitle('Parceiros | Beniago Internacional');
+	const { t } = useTranslation();
+	useDocumentTitle(t('parceiros.title') + ' | Beniago Internacional');
+
 	return (
 		<>
 			<div
@@ -10,18 +24,18 @@ export default function Parceiros() {
 			>
 				<div className="container">
 					<h1 className="display-3 mb-4 animated slideInDown">
-						Parceiros
+						{t('parceiros.title')}
 					</h1>
 					<nav aria-label="breadcrumb animated slideInDown">
 						<ol className="breadcrumb mb-0">
 							<li className="breadcrumb-item">
-								<a href="/">Home</a>
+								<a href="/">{t('breadcrumb.home')}</a>
 							</li>
 							<li
 								className="breadcrumb-item active"
 								aria-current="page"
 							>
-								Parceiros
+								{t('parceiros.title')}
 							</li>
 						</ol>
 					</nav>
@@ -36,159 +50,32 @@ export default function Parceiros() {
 						style={{ maxWidth: '600px' }}
 					>
 						<p className="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">
-							Nossos Parceiros
+							{t('parceiros.badge')}
 						</p>
-						<h3 className="mb-1">
-							Conheça nossos Parceiros de negócio
-						</h3>
-						<p className="mb-5">
-							Asseguramos a excelência dos produtos que
-							comercializamos tambem pelas parcerias que
-							estabelecemos criteriosamente com as mais
-							prestigiadas e idóneas Empresas Multinacionais que
-							se encontram nos mais elevados patamares no que
-							respeita a Investigação e Desenvolvimento.
-						</p>
+						<h3 className="mb-1">{t('parceiros.subtitle')}</h3>
+						<p className="mb-5">{t('parceiros.desc')}</p>
 					</div>
 					<div className="row justify-content-center">
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img
-										src="/img/parceiros/origin.png"
-										alt=""
-									/>
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										ORIGIN PHARMA
-									</a>
-								</div>
-							</div>
-						</div>
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img
-										src="/img/parceiros/biobase.png"
-										alt=""
-									/>
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										BIOBASE
-									</a>
+						{parceiros.map((p, i) => (
+							<div
+								key={i}
+								className="col-sm-6 col-md-3 mb-3"
+							>
+								<div className="card">
+									<div className="card__img">
+										<img src={p.img} alt="" />
+									</div>
+									<div className="card__subtitle">
+										{t('parceiros.label')}
+									</div>
+									<div className="card__wrapper">
+										<a href="#" className="card__title">
+											{p.nome}
+										</a>
+									</div>
 								</div>
 							</div>
-						</div>
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img src="/img/parceiros/bv.png" alt="" />
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										BASTOS VIEGAS
-									</a>
-								</div>
-							</div>
-						</div>
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img src="/img/parceiros/basi.png" alt="" />
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										BASI
-									</a>
-								</div>
-							</div>
-						</div>
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img
-										src="/img/parceiros/labesfal.png"
-										alt=""
-									/>
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										LABESFAL
-									</a>
-								</div>
-							</div>
-						</div>
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img
-										src="/img/parceiros/mindray.png"
-										alt=""
-									/>
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										MINDRAY
-									</a>
-								</div>
-							</div>
-						</div>
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img
-										src="/img/parceiros/teuto.png"
-										alt=""
-									/>
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										TEUTO
-									</a>
-								</div>
-							</div>
-						</div>
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img
-										src="/img/parceiros/top_gloves.png"
-										alt=""
-									/>
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										TOP GLOVES
-									</a>
-								</div>
-							</div>
-						</div>
-						<div className="col-sm-6 col-md-3 mb-3">
-							<div className="card">
-								<div className="card__img">
-									<img
-										src="/img/parceiros/bensaude.png"
-										alt=""
-									/>
-								</div>
-								<div className="card__subtitle">Parceiro</div>
-								<div className="card__wrapper">
-									<a href="#" className="card__title">
-										BENSAÚDE
-									</a>
-								</div>
-							</div>
-						</div>
+						))}
 					</div>
 				</div>
 			</div>

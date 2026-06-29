@@ -1,0 +1,156 @@
+{
+	"nav": {
+		"home": "Home",
+		"about": "About Us",
+		"commitment": "Commitment",
+		"facilities": "Facilities",
+		"team": "Team",
+		"partners": "Partners",
+		"catalog": "Catalog",
+		"contact": "Contact"
+	},
+	"topbar": {
+		"welcome": "Welcome to Beniago Internacional",
+		"address1": "Rua Major Marcelino Dias, Luanda - Angola",
+		"address2": "Av. Engenheiro Arantes 1900-221, Lisbon - Portugal"
+	},
+	"hero": {
+		"title": "Your Trusted Partner",
+		"cta": "Learn More",
+		"phone": "949 410 976"
+	},
+	"home": {
+		"about": {
+			"badge": "BENIAGO INTERNACIONAL",
+			"title": "Your Trusted Partner",
+			"desc1": "Beniago Internacional is a company based in Angola, prepared and qualified in the healthcare sector. We integrate professionals with proven qualifications and experience that grants them seniority and technical quality in various technical areas.",
+			"desc2": "To our clients we provide a service of great professionalism, whose main objective focuses on quality and safety.",
+			"features": {
+				"prestige": { "title": "Premium Products", "desc": "The most reputable brands in the market" },
+				"team": { "title": "Dedicated Team", "desc": "With passion and commitment, we overcome any challenge" },
+				"support": { "title": "Guaranteed Support", "desc": "We will be with you whenever you need" }
+			}
+		},
+		"counters": {
+			"clients": "Satisfied Clients",
+			"projects": "Completed Projects",
+			"employees": "Dedicated Employees"
+		},
+		"whyUs": {
+			"badge": "Why Choose Us!",
+			"title": "Some reasons to choose our services",
+			"desc": "In our organization, we believe there are certain fundamental elements that allow us to provide exceptional service. These elements are deeply rooted in everything we do. They are the driving force behind our ability to meet your needs effectively and efficiently, and they are the reason we continue to exceed expectations every time.",
+			"items": {
+				"quality": { "title": "Quality Services", "desc": "We strive to offer exceptional solutions that meet and exceed our clients' expectations" },
+				"professionals": { "title": "Professional Team", "desc": "We are capable of overcoming any challenge and achieving excellence" },
+				"excellence": { "title": "Guaranteed Excellence", "desc": "You can trust us to deliver high-quality results every time" }
+			}
+		},
+		"form": {
+			"badge": "Talk to Us",
+			"title": "Need a Quote? Talk to Us",
+			"name": "Name",
+			"email": "Email",
+			"phone": "Phone",
+			"selectRamo": "Select the Sector",
+			"ramoLabel": "Sector",
+			"nif": "Tax ID",
+			"message": "Message",
+			"submit": "Send",
+			"options": {
+				"equipamentos": "Equipment",
+				"consumiveis": "Consumables",
+				"medicamentos": "Medicines",
+				"mobiliario": "Hospital Furniture"
+			}
+		},
+		"areas": {
+			"badge": "Business Areas",
+			"title": "Discover our areas of expertise",
+			"subtitle": "Sector"
+		}
+	},
+	"sobre": {
+		"title": "About Us",
+		"badge": "BENIAGO INTERNACIONAL",
+		"subtitle": "Your Trusted Partner",
+		"desc1": "Beniago Internacional is a company based in Angola, qualified in the healthcare sector. We integrate professionals with proven qualifications and experience that grants them seniority and technical quality in various technical areas.",
+		"desc2": "To our clients we provide a service of great professionalism, whose main objective focuses on quality and safety."
+	},
+	"parceiros": {
+		"title": "Partners",
+		"badge": "Our Partners",
+		"subtitle": "Meet our business partners",
+		"desc": "We ensure the excellence of the products we sell through carefully established partnerships with the most prestigious and reputable multinational companies that stand at the highest levels of Research and Development.",
+		"label": "Partner"
+	},
+	"contacto": {
+		"title": "Contact",
+		"badge": "Get in Touch",
+		"subtitle": "If you have any questions, don't hesitate to contact us!",
+		"name": "Name",
+		"phone": "Phone",
+		"email": "Email",
+		"subject": "Subject",
+		"messagePlaceholder": "Write a message",
+		"messageLabel": "Message",
+		"submit": "Send"
+	},
+	"ramo": {
+		"breadcrumb": "Business Areas",
+		"desc2": "To our clients we provide a service of great professionalism, whose main objective focuses on quality and safety.",
+		"gallery": "Gallery"
+	},
+	"tabs": {
+		"mission": "Mission",
+		"vision": "Vision",
+		"values": "Values",
+		"missionText": "Our mission is to offer innovative and personalized solutions to our clients' needs, acting with ethics and social responsibility, and to be the preferred choice for clients seeking high-quality services.",
+		"visionText": "Our vision is to be recognized as a leading company in quality, to be a reference employer, offering our employees opportunities for growth and professional development, and above all to contribute to the sustainable development of Angola.",
+		"valuesList": ["Rigor", "Trust", "Dedication", "Commitment"]
+	},
+	"tabsRamo": {
+		"valuesList": ["Rigor", "Trust", "Dedication", "Commitment"]
+	},
+	"footer": {
+		"headquarters": "Headquarters",
+		"address": "Rua Major Marcelino Dias, Maculusso, Ed. Santa Marta, 6th Floor, Luanda - Angola",
+		"copyright": "All Rights Reserved",
+		"developedBy": "Developed by"
+	},
+	"compromisso": {
+		"title": "Commitment",
+		"badge": "Our Commitment",
+		"subtitle": "Our commitment to excellence",
+		"desc1": "At Beniago Internacional, our commitment is to quality, ethics and customer satisfaction. We work tirelessly to ensure that every product and service we offer meets the highest standards of excellence.",
+		"desc2": "We believe that trust is built with transparency and dedication. Therefore, we maintain open communication with all our partners and clients, ensuring that every step of our work is guided by integrity and professionalism."
+	},
+	"instalacoes": {
+		"title": "Facilities",
+		"badge": "Our Facilities",
+		"office": "Office",
+		"officeDesc": "Discover our modern office facilities, designed to provide the best working environment for our team.",
+		"warehouse": "Warehouse",
+		"warehouseDesc": "Our warehouse is equipped with the latest technology to ensure the best management and conservation of products."
+	},
+	"equipa": {
+		"title": "Team",
+		"badge": "Our Team",
+		"subtitle": "Meet the professionals who make the difference",
+		"groupPhoto": "Team Photo",
+		"members": [
+			{ "name": "Daniel Botuá", "role": "Secretary" },
+			{ "name": "Lucas Mendes", "role": "Administrative Assistant" },
+			{ "name": "José João", "role": "Assembly Technician" },
+			{ "name": "Yuri Agistonho", "role": "Logistics Manager" },
+			{ "name": "Team Member", "role": "Role" }
+		]
+	},
+	"carousel": {
+		"prev": "Previous",
+		"next": "Next"
+	},
+	"breadcrumb": {
+		"home": "Home"
+	}
+}

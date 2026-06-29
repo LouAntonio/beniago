@@ -1,6 +1,14 @@
 import { NavLink } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function Header() {
+	const { t, i18n } = useTranslation();
+
+	const changeLanguage = (lng) => {
+		i18n.changeLanguage(lng);
+		localStorage.setItem('lang', lng);
+	};
+
 	return (
 		<>
 			<div
@@ -19,9 +27,9 @@ export default function Header() {
 							&nbsp;
 						</small>
 					</div>
-					<div className="col-lg-9 px-5 text-end">
+					<div className="col-lg-9 px-5 text-end d-flex align-items-center justify-content-end gap-3">
 						<small className="bv d-inline-block border border-white rounded text-primary fw-semi-bold py-1 px-3 animated slideInDown">
-							Benvindo à Beniago Internacional
+							{t('topbar.welcome')}
 						</small>
 						<small>
 							<i className="fa fa-envelope text-primary me-2"></i>
@@ -29,10 +37,36 @@ export default function Header() {
 								geral@beniago.com
 							</a>
 						</small>
-						<small className="ms-4">
+						<small>
 							<i className="fa fa-phone-alt text-primary me-2"></i>
 							<a href="tel:+244928800070">+244 928 800 070</a>
 						</small>
+						<div className="d-flex align-items-center gap-1 ms-3">
+							<img
+								src="/img/language/pt.png"
+								alt="PT"
+								onClick={() => changeLanguage('pt')}
+								style={{
+									width: '22px',
+									height: '15px',
+									cursor: 'pointer',
+									opacity: i18n.language === 'pt' ? 1 : 0.4,
+									border: i18n.language === 'pt' ? '1px solid #c29d53' : '1px solid transparent',
+								}}
+							/>
+							<img
+								src="/img/language/en.png"
+								alt="EN"
+								onClick={() => changeLanguage('en')}
+								style={{
+									width: '22px',
+									height: '15px',
+									cursor: 'pointer',
+									opacity: i18n.language === 'en' ? 1 : 0.4,
+									border: i18n.language === 'en' ? '1px solid #c29d53' : '1px solid transparent',
+								}}
+							/>
+						</div>
 					</div>
 				</div>
 
@@ -68,62 +102,73 @@ export default function Header() {
 						id="navbarCollapse"
 					>
 						<div className="navbar-nav ms-auto p-4 p-lg-0">
-							<span className="nav-item nav-link active slogan">
-								A sua Saúde é a nossa Motivação
-							</span>
 							<NavLink to="/" end className="nav-item nav-link">
-								Home
+								{t('nav.home')}
 							</NavLink>
 							<NavLink to="/sobre" className="nav-item nav-link">
-								Quem Somos
+								{t('nav.about')}
+							</NavLink>
+							<NavLink
+								to="/compromisso"
+								className="nav-item nav-link"
+							>
+								{t('nav.commitment')}
+							</NavLink>
+							<NavLink
+								to="/instalacoes"
+								className="nav-item nav-link"
+							>
+								{t('nav.facilities')}
+							</NavLink>
+							<NavLink
+								to="/equipa"
+								className="nav-item nav-link"
+							>
+								{t('nav.team')}
 							</NavLink>
 							<NavLink
 								to="/parceiros"
 								className="nav-item nav-link"
 							>
-								Parceiros
+								{t('nav.partners')}
 							</NavLink>
-							<span className="nav-item nav-link">Armazém</span>
-							<span className="nav-item nav-link">Catálogo</span>
+							<a
+								href="/catalogo/Catalogo_Beniago_Saude.pdf"
+								download
+								className="nav-item nav-link"
+							>
+								{t('nav.catalog')}
+							</a>
 							<NavLink
 								to="/contacto"
 								className="nav-item nav-link"
 							>
-								Contacto
+								{t('nav.contact')}
 							</NavLink>
-							<a
-								href="#"
-								style={{
-									display: 'none',
-									alignItems: 'center',
-									marginLeft: '15px',
-								}}
-							>
+							<div className="d-flex d-lg-none align-items-center gap-1 ms-3 mt-2">
+								<img
+									src="/img/language/pt.png"
+									alt="PT"
+									onClick={() => changeLanguage('pt')}
+									style={{
+										width: '22px',
+										height: '15px',
+										cursor: 'pointer',
+										opacity: i18n.language === 'pt' ? 1 : 0.4,
+									}}
+								/>
 								<img
 									src="/img/language/en.png"
-									style={{ width: '25px', height: '25px' }}
+									alt="EN"
+									onClick={() => changeLanguage('en')}
+									style={{
+										width: '22px',
+										height: '15px',
+										cursor: 'pointer',
+										opacity: i18n.language === 'en' ? 1 : 0.4,
+									}}
 								/>
-							</a>
-						</div>
-						<div className="d-none ms-2">
-							<a
-								className="btn btn-light btn-sm-square rounded-circle ms-3"
-								href="#"
-							>
-								<small className="fab fa-facebook-f text-primary"></small>
-							</a>
-							<a
-								className="btn btn-light btn-sm-square rounded-circle ms-3"
-								href="#"
-							>
-								<small className="fab fa-instagram text-primary"></small>
-							</a>
-							<a
-								className="btn btn-light btn-sm-square rounded-circle ms-3"
-								href="#"
-							>
-								<small className="fab fa-whatsapp text-primary"></small>
-							</a>
+							</div>
 						</div>
 					</div>
 				</nav>

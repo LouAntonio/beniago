@@ -2,6 +2,9 @@ import { Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import Sobre from './pages/Sobre';
+import Compromisso from './pages/Compromisso';
+import Instalacoes from './pages/Instalacoes';
+import Equipa from './pages/Equipa';
 import Parceiros from './pages/Parceiros';
 import Contacto from './pages/Contacto';
 import Medicamentos from './pages/Medicamentos';
@@ -15,6 +18,9 @@ export default function App() {
 			<Route element={<Layout />}>
 				<Route path="/" element={<Home />} />
 				<Route path="/sobre" element={<Sobre />} />
+				<Route path="/compromisso" element={<Compromisso />} />
+				<Route path="/instalacoes" element={<Instalacoes />} />
+				<Route path="/equipa" element={<Equipa />} />
 				<Route path="/parceiros" element={<Parceiros />} />
 				<Route path="/contacto" element={<Contacto />} />
 				<Route path="/medicamentos" element={<Medicamentos />} />
