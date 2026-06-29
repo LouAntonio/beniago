@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
+import LangToggle from './LangToggle';
 import useScrollToTop from '../hooks/useScrollToTop';
 
 export default function Layout() {
@@ -79,6 +80,7 @@ export default function Layout() {
 		<>
 			<Header />
 			<Outlet />
+			<LangToggle />
 			<Footer />
 		</>
 	);

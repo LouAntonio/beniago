@@ -45,32 +45,7 @@ export default function Header() {
 							<i className="fa fa-phone-alt text-primary me-2"></i>
 							<a href="tel:949410976">949 410 976</a>
 						</small>
-						<div className="d-flex align-items-center gap-1 ms-3">
-							<img
-								src="/img/language/pt.png"
-								alt="PT"
-								onClick={() => changeLanguage('pt')}
-								style={{
-									width: '22px',
-									height: '15px',
-									cursor: 'pointer',
-									opacity: i18n.language === 'pt' ? 1 : 0.4,
-									border: i18n.language === 'pt' ? '1px solid #c29d53' : '1px solid transparent',
-								}}
-							/>
-							<img
-								src="/img/language/en.png"
-								alt="EN"
-								onClick={() => changeLanguage('en')}
-								style={{
-									width: '22px',
-									height: '15px',
-									cursor: 'pointer',
-									opacity: i18n.language === 'en' ? 1 : 0.4,
-									border: i18n.language === 'en' ? '1px solid #c29d53' : '1px solid transparent',
-								}}
-							/>
-						</div>
+
 					</div>
 				</div>
 
@@ -149,30 +124,7 @@ export default function Header() {
 							>
 								{t('nav.contact')}
 							</NavLink>
-							<div className="d-flex d-lg-none align-items-center gap-1 ms-3 mt-2">
-								<img
-									src="/img/language/pt.png"
-									alt="PT"
-									onClick={() => changeLanguage('pt')}
-									style={{
-										width: '22px',
-										height: '15px',
-										cursor: 'pointer',
-										opacity: i18n.language === 'pt' ? 1 : 0.4,
-									}}
-								/>
-								<img
-									src="/img/language/en.png"
-									alt="EN"
-									onClick={() => changeLanguage('en')}
-									style={{
-										width: '22px',
-										height: '15px',
-										cursor: 'pointer',
-										opacity: i18n.language === 'en' ? 1 : 0.4,
-									}}
-								/>
-							</div>
+
 						</div>
 					</div>
 				</nav>
