@@ -9,6 +9,7 @@ export default function Home() {
 		<>
 			<div
 				className="container-fluid p-0 mb-5 wow fadeIn"
+				style={{ minHeight: '100vh' }}
 				data-wow-delay="0.1s"
 			>
 				<div
@@ -56,20 +57,6 @@ export default function Home() {
 											<h1 className="display-4 mb-4 animated slideInDown d-none">
 												{t('hero.title')}
 											</h1>
-											<a
-												href={`tel:${t('hero.phone').replace(/\s/g, '')}`}
-												className="btn btn-primary py-2 px-4 animated slideInDown bv"
-												style={{
-													position: 'absolute',
-													right: '14vw',
-													bottom: '20vh',
-													borderWidth: '2px',
-													fontWeight: 800,
-												}}
-											>
-												<i className="fa fa-phone-alt me-2"></i>
-												{t('hero.phone')}
-											</a>
 											<a
 												href="/sobre/"
 												className="btn btn-primary py-3 px-5 animated slideInDown bv"

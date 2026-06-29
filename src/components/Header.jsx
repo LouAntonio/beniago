@@ -41,6 +41,10 @@ export default function Header() {
 							<i className="fa fa-phone-alt text-primary me-2"></i>
 							<a href="tel:+244928800070">+244 928 800 070</a>
 						</small>
+						<small className="ms-2">
+							<i className="fa fa-phone-alt text-primary me-2"></i>
+							<a href="tel:949410976">949 410 976</a>
+						</small>
 						<div className="d-flex align-items-center gap-1 ms-3">
 							<img
 								src="/img/language/pt.png"

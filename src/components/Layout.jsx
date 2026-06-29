@@ -24,6 +24,57 @@ export default function Layout() {
 		return () => clearTimeout(timer);
 	}, [location.pathname]);
 
+	useEffect(() => {
+		const typedText = document.querySelector('.typed-text');
+		const cursor = document.querySelector('.cursor');
+		if (!typedText || !cursor) return;
+
+		const textArray = [
+			'Rua Major Marcelino Dias, Luanda - Angola',
+			'Av. Engenheiro Arantes 1900-221, Lisboa - Portugal',
+		];
+
+		let textArrayIndex = 0;
+		let charIndex = 0;
+		let timeoutId;
+
+		const erase = () => {
+			if (charIndex > 0) {
+				cursor.classList.remove('blink');
+				typedText.textContent = textArray[textArrayIndex].slice(
+					0,
+					charIndex - 1,
+				);
+				charIndex--;
+				timeoutId = setTimeout(erase, 80);
+			} else {
+				cursor.classList.add('blink');
+				textArrayIndex++;
+				if (textArrayIndex > textArray.length - 1) {
+					textArrayIndex = 0;
+				}
+				timeoutId = setTimeout(type, 1000);
+			}
+		};
+
+		const type = () => {
+			if (charIndex <= textArray[textArrayIndex].length - 1) {
+				cursor.classList.remove('blink');
+				typedText.textContent +=
+					textArray[textArrayIndex].charAt(charIndex);
+				charIndex++;
+				timeoutId = setTimeout(type, 120);
+			} else {
+				cursor.classList.add('blink');
+				timeoutId = setTimeout(erase, 1000);
+			}
+		};
+
+		timeoutId = setTimeout(type, 100);
+
+		return () => clearTimeout(timeoutId);
+	}, [location.pathname]);
+
 	return (
 		<>
 			<Header />
