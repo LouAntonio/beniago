@@ -5,6 +5,20 @@ export default function Instalacoes() {
 	const { t } = useTranslation();
 	useDocumentTitle(t('instalacoes.title') + ' | Beniago Internacional');
 
+	const officeImages = [
+		'/img/galeria/1.jpg',
+		'/img/galeria/2.jpg',
+		'/img/galeria/1.jpg',
+		'/img/galeria/2.jpg',
+	];
+
+	const warehouseImages = [
+		'/img/galeria/2.jpg',
+		'/img/galeria/1.jpg',
+		'/img/galeria/2.jpg',
+		'/img/galeria/1.jpg',
+	];
+
 	return (
 		<>
 			<div
@@ -43,62 +57,72 @@ export default function Instalacoes() {
 						</p>
 					</div>
 
-					<div className="row g-5 mt-3">
-						<div className="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-							<h3 className="mb-3">{t('instalacoes.office')}</h3>
-							<p className="mb-4">{t('instalacoes.officeDesc')}</p>
-							<div className="row g-3">
-								<div className="col-6">
-									<img
-										src="/img/galeria/1.jpg"
-										alt={t('instalacoes.office')}
-										className="img-fluid rounded"
-									/>
-								</div>
-								<div className="col-6">
-									<img
-										src="/img/galeria/2.jpg"
-										alt={t('instalacoes.office')}
-										className="img-fluid rounded"
-									/>
-								</div>
-								<div className="col-12">
-									<img
-										src="/img/galeria/2.jpg"
-										alt={t('instalacoes.office')}
-										className="img-fluid rounded"
-									/>
-								</div>
+					<div className="row justify-content-center mb-4">
+						<div className="col-lg-8 text-center">
+							<div className="section-title">
+								<div className="divider mx-auto my-4"></div>
 							</div>
 						</div>
+					</div>
 
-						<div className="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-							<h3 className="mb-3">{t('instalacoes.warehouse')}</h3>
-							<p className="mb-4">{t('instalacoes.warehouseDesc')}</p>
-							<div className="row g-3">
-								<div className="col-12">
+					<div className="row mb-5">
+						<div className="col-12">
+							<h3 className="mb-4" style={{ color: '#c29d53' }}>
+								<i className="bi bi-building me-2"></i>
+								{t('instalacoes.office')}
+							</h3>
+							<p className="mb-4 text-muted">
+								{t('instalacoes.officeDesc')}
+							</p>
+						</div>
+						{officeImages.map((src, i) => (
+							<div
+								className="col-lg-3 col-md-6 col-sm-6 mb-4"
+								key={`office-${i}`}
+							>
+								<div className="card border-0 shadow-sm">
 									<img
-										src="/img/galeria/2.jpg"
-										alt={t('instalacoes.warehouse')}
-										className="img-fluid rounded"
-									/>
-								</div>
-								<div className="col-6">
-									<img
-										src="/img/galeria/1.jpg"
-										alt={t('instalacoes.warehouse')}
-										className="img-fluid rounded"
-									/>
-								</div>
-								<div className="col-6">
-									<img
-										src="/img/galeria/1.jpg"
-										alt={t('instalacoes.warehouse')}
-										className="img-fluid rounded"
+										src={src}
+										alt={`${t('instalacoes.office')} ${i + 1}`}
+										className="card-img-top"
+										style={{
+											height: '200px',
+											objectFit: 'cover',
+										}}
 									/>
 								</div>
 							</div>
+						))}
+					</div>
+
+					<div className="row">
+						<div className="col-12">
+							<h3 className="mb-4" style={{ color: '#c29d53' }}>
+								<i className="bi bi-shop me-2"></i>
+								{t('instalacoes.warehouse')}
+							</h3>
+							<p className="mb-4 text-muted">
+								{t('instalacoes.warehouseDesc')}
+							</p>
 						</div>
+						{warehouseImages.map((src, i) => (
+							<div
+								className="col-lg-3 col-md-6 col-sm-6 mb-4"
+								key={`warehouse-${i}`}
+							>
+								<div className="card border-0 shadow-sm">
+									<img
+										src={src}
+										alt={`${t('instalacoes.warehouse')} ${i + 1}`}
+										className="card-img-top"
+										style={{
+											height: '200px',
+											objectFit: 'cover',
+										}}
+									/>
+								</div>
+							</div>
+						))}
 					</div>
 				</div>
 			</div>
