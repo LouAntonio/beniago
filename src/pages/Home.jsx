@@ -27,6 +27,32 @@ export default function Home() {
 								<div className="container">
 									<div className="row justify-content-start">
 										<div className="col-lg-8">
+											<h2
+												className="slogan"
+												style={{
+													position: 'relative',
+													top: 'auto',
+													left: 'auto',
+													transform: 'none',
+													background:
+														'rgba(0, 0, 0, 0.6)',
+													backdropFilter:
+														'blur(5px)',
+													padding: '15px 25px',
+													borderRadius: '10px',
+													color: '#c29d53',
+													border:
+														'2px solid rgba(194, 157, 83, 0.3)',
+													display: 'inline-block',
+													fontSize: '1.2rem',
+													fontWeight: 'bolder',
+													textTransform:
+														'uppercase',
+													textShadow: 'none'
+												}}
+											>
+												{t('hero.slogan')}
+											</h2>
 											<h1 className="display-4 mb-4 animated slideInDown d-none">
 												{t('hero.title')}
 											</h1>
