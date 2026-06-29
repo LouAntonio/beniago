@@ -1,9 +1,13 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useDocumentTitle from '../hooks/useDocumentTitle';
+import Lightbox from '../components/Lightbox';
 
 export default function Instalacoes() {
 	const { t } = useTranslation();
 	useDocumentTitle(t('instalacoes.title') + ' | Beniago Internacional');
+
+	const [lightbox, setLightbox] = useState(null);
 
 	const officeImages = [
 		'/img/galeria/1.jpg',
@@ -18,6 +22,30 @@ export default function Instalacoes() {
 		'/img/galeria/2.jpg',
 		'/img/galeria/1.jpg',
 	];
+
+	const handleImageClick = (images, index) => {
+		setLightbox({
+			images,
+			currentIndex: index,
+			onClose: () => setLightbox(null),
+			onPrev: () =>
+				setLightbox((prev) => ({
+					...prev,
+					currentIndex:
+						prev.currentIndex === 0
+							? prev.images.length - 1
+							: prev.currentIndex - 1,
+				})),
+			onNext: () =>
+				setLightbox((prev) => ({
+					...prev,
+					currentIndex:
+						prev.currentIndex === prev.images.length - 1
+							? 0
+							: prev.currentIndex + 1,
+				})),
+		});
+	};
 
 	return (
 		<>
@@ -80,7 +108,12 @@ export default function Instalacoes() {
 								className="col-lg-3 col-md-6 col-sm-6 mb-4"
 								key={`office-${i}`}
 							>
-								<div className="card border-0 shadow-sm">
+								<div
+									className="card border-0 shadow-sm gallery-card"
+									onClick={() =>
+										handleImageClick(officeImages, i)
+									}
+								>
 									<img
 										src={src}
 										alt={`${t('instalacoes.office')} ${i + 1}`}
@@ -90,6 +123,9 @@ export default function Instalacoes() {
 											objectFit: 'cover',
 										}}
 									/>
+									<div className="gallery-overlay">
+										<i className="bi bi-search"></i>
+									</div>
 								</div>
 							</div>
 						))}
@@ -110,7 +146,12 @@ export default function Instalacoes() {
 								className="col-lg-3 col-md-6 col-sm-6 mb-4"
 								key={`warehouse-${i}`}
 							>
-								<div className="card border-0 shadow-sm">
+								<div
+									className="card border-0 shadow-sm gallery-card"
+									onClick={() =>
+										handleImageClick(warehouseImages, i)
+									}
+								>
 									<img
 										src={src}
 										alt={`${t('instalacoes.warehouse')} ${i + 1}`}
@@ -120,12 +161,25 @@ export default function Instalacoes() {
 											objectFit: 'cover',
 										}}
 									/>
+									<div className="gallery-overlay">
+										<i className="bi bi-search"></i>
+									</div>
 								</div>
 							</div>
 						))}
 					</div>
 				</div>
 			</div>
+
+			{lightbox && (
+				<Lightbox
+					images={lightbox.images}
+					currentIndex={lightbox.currentIndex}
+					onClose={lightbox.onClose}
+					onPrev={lightbox.onPrev}
+					onNext={lightbox.onNext}
+				/>
+			)}
 		</>
 	);
 }
