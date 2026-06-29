@@ -41,7 +41,7 @@ export default function Home() {
 														'blur(5px)',
 													padding: '15px 25px',
 													borderRadius: '10px',
-													color: '#c29d53',
+													color: '#B99B62',
 													border:
 														'2px solid rgba(194, 157, 83, 0.3)',
 													display: 'inline-block',

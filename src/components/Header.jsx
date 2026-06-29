@@ -13,7 +13,7 @@ export default function Header() {
 				<div className="top-bar row gx-0 align-items-center d-none d-lg-flex">
 					<div
 						className="col-lg-3 px-5 text-start"
-						style={{ color: '#555' }}
+						style={{ color: '#D8D7C4' }}
 					>
 						<small>
 							<i className="fa fa-map-marker-alt text-primary me-2"></i>
@@ -50,7 +50,7 @@ export default function Header() {
 				>
 					<NavLink to="/" className="navbar-brand ms-4 ms-lg-0">
 						<img
-							src="/img/logo2.png"
+							src="/img/newLogoBG.png"
 							alt=""
 							style={{ width: '250px' }}
 						/>

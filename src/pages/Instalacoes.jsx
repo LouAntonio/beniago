@@ -95,7 +95,7 @@ export default function Instalacoes() {
 
 					<div className="row mb-5">
 						<div className="col-12">
-							<h3 className="mb-4" style={{ color: '#c29d53' }}>
+							<h3 className="mb-4" style={{ color: '#B99B62' }}>
 								<i className="bi bi-building me-2"></i>
 								{t('instalacoes.office')}
 							</h3>
@@ -133,7 +133,7 @@ export default function Instalacoes() {
 
 					<div className="row">
 						<div className="col-12">
-							<h3 className="mb-4" style={{ color: '#c29d53' }}>
+							<h3 className="mb-4" style={{ color: '#B99B62' }}>
 								<i className="bi bi-shop me-2"></i>
 								{t('instalacoes.warehouse')}
 							</h3>

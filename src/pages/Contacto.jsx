@@ -37,7 +37,7 @@ export default function Contacto() {
 						<div
 							className="col-lg-6 wow fadeIn"
 							data-wow-delay="0.1s"
-							style={{ color: '#555' }}
+							style={{ color: '#D8D7C4' }}
 						>
 							<p className="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">
 								{t('contacto.badge')}
