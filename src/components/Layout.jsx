@@ -12,7 +12,7 @@ export default function Layout() {
 	useEffect(() => {
 		const timer = setTimeout(() => {
 			if (window.WOW) {
-				new window.WOW().init();
+				window.WOW.prototype.sync();
 			}
 			if (window.jQuery && window.jQuery.fn.counterUp) {
 				window.jQuery('[data-toggle="counter-up"]').counterUp({
