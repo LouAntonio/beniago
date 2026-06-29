@@ -52,25 +52,28 @@ export default function Equipa() {
 						<h3 className="mb-5">{t('equipa.subtitle')}</h3>
 					</div>
 
-					<div className="row g-4">
+					<div className="row g-4 justify-content-center">
 						{members.map((member, index) => (
 							<div
 								key={index}
-								className="col-lg-3 col-md-6 wow fadeInUp"
+								className="col-lg-3 col-md-6 col-sm-8 wow fadeInUp"
 								data-wow-delay={`${0.1 * (index + 1)}s`}
 							>
-								<div className="team-item">
-									<img
-										className="img-fluid rounded"
-										src={member.img}
-										alt={t(member.nameKey)}
-									/>
-									<div className="team-text">
-										<h6 className="mb-0 text-center">
+								<div className="team-card">
+									<div className="team-card-img">
+										<img
+											src={member.img}
+											alt={t(member.nameKey)}
+										/>
+									</div>
+									<div className="team-card-body">
+										<div className="team-card-line" />
+										<h5 className="team-card-name">
 											{t(member.nameKey)}
-											<br />
+										</h5>
+										<span className="team-card-role">
 											{t(member.roleKey)}
-										</h6>
+										</span>
 									</div>
 								</div>
 							</div>
