@@ -9,7 +9,7 @@ export default function LangToggle() {
 				className={`lang-btn${i18n.language === 'pt' ? ' active' : ''}`}
 				onClick={() => {
 					i18n.changeLanguage('pt');
-					localStorage.setItem('lang', 'pt');
+					localStorage.setItem('i18nextLng', 'pt');
 				}}
 			>
 				PT
@@ -18,7 +18,7 @@ export default function LangToggle() {
 				className={`lang-btn${i18n.language === 'en' ? ' active' : ''}`}
 				onClick={() => {
 					i18n.changeLanguage('en');
-					localStorage.setItem('lang', 'en');
+					localStorage.setItem('i18nextLng', 'en');
 				}}
 			>
 				EN
