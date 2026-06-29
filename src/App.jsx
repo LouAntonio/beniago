@@ -10,18 +10,18 @@ import Consumiveis from './pages/Consumiveis';
 import Mobiliario from './pages/Mobiliario';
 
 export default function App() {
-  return (
-    <Routes>
-      <Route element={<Layout />}>
-        <Route path="/" element={<Home />} />
-        <Route path="/sobre" element={<Sobre />} />
-        <Route path="/parceiros" element={<Parceiros />} />
-        <Route path="/contacto" element={<Contacto />} />
-        <Route path="/medicamentos" element={<Medicamentos />} />
-        <Route path="/equipamentos" element={<Equipamentos />} />
-        <Route path="/consumiveis" element={<Consumiveis />} />
-        <Route path="/mobiliario_escritorio" element={<Mobiliario />} />
-      </Route>
-    </Routes>
-  );
+	return (
+		<Routes>
+			<Route element={<Layout />}>
+				<Route path="/" element={<Home />} />
+				<Route path="/sobre" element={<Sobre />} />
+				<Route path="/parceiros" element={<Parceiros />} />
+				<Route path="/contacto" element={<Contacto />} />
+				<Route path="/medicamentos" element={<Medicamentos />} />
+				<Route path="/equipamentos" element={<Equipamentos />} />
+				<Route path="/consumiveis" element={<Consumiveis />} />
+				<Route path="/mobiliario_escritorio" element={<Mobiliario />} />
+			</Route>
+		</Routes>
+	);
 }
