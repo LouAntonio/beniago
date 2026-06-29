@@ -1,6 +1,8 @@
 import RamoProduto from './RamoProduto';
+import useDocumentTitle from '../hooks/useDocumentTitle';
 
 export default function Medicamentos() {
+	useDocumentTitle('Medicamentos | Beniago Internacional');
 	return (
 		<RamoProduto
 			titulo="Medicamentos"

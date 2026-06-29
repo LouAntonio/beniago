@@ -1,4 +1,7 @@
+import useDocumentTitle from '../hooks/useDocumentTitle';
+
 export default function Parceiros() {
+	useDocumentTitle('Parceiros | Beniago Internacional');
 	return (
 		<>
 			<div

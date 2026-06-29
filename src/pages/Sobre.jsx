@@ -1,4 +1,7 @@
+import useDocumentTitle from '../hooks/useDocumentTitle';
+
 export default function Sobre() {
+	useDocumentTitle('Quem Somos | Beniago Internacional');
 	return (
 		<>
 			<div

@@ -1,6 +1,8 @@
 import RamoProduto from './RamoProduto';
+import useDocumentTitle from '../hooks/useDocumentTitle';
 
 export default function Consumiveis() {
+	useDocumentTitle('Consumíveis | Beniago Internacional');
 	return (
 		<RamoProduto
 			titulo="Consumíveis"

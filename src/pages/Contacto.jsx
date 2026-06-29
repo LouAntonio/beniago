@@ -1,4 +1,7 @@
+import useDocumentTitle from '../hooks/useDocumentTitle';
+
 export default function Contacto() {
+	useDocumentTitle('Contacto | Beniago Internacional');
 	return (
 		<>
 			<div

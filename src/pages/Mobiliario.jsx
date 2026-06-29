@@ -1,6 +1,8 @@
 import RamoProduto from './RamoProduto';
+import useDocumentTitle from '../hooks/useDocumentTitle';
 
 export default function Mobiliario() {
+	useDocumentTitle('Mobiliário de Escritório | Beniago Internacional');
 	return (
 		<RamoProduto
 			titulo="Mobiliário de Escritório"

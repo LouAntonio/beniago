@@ -1,4 +1,7 @@
+import useDocumentTitle from '../hooks/useDocumentTitle';
+
 export default function Home() {
+	useDocumentTitle('Beniago Internacional');
 	return (
 		<>
 			<div
