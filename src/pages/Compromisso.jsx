@@ -44,8 +44,11 @@ export default function Compromisso() {
 							<h1 className="display-5 mb-4">
 								{t('compromisso.subtitle')}
 							</h1>
-							<p className="mb-4">{t('compromisso.desc1')}</p>
-							<p className="mb-4">{t('compromisso.desc2')}</p>
+							<p className="mb-4">{t('compromisso.desc')}</p>
+							<div className="mt-5 pt-3">
+								<h5 className="fw-bold mb-1">{t('compromisso.signature')}</h5>
+								<p className="text-muted mb-0">{t('compromisso.role')}</p>
+							</div>
 						</div>
 					</div>
 				</div>
