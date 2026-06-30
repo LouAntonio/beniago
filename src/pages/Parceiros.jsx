@@ -10,6 +10,13 @@ const parceiros = [
 	{ img: '/img/parceiros/mindray.png', nome: 'MINDRAY' },
 	{ img: '/img/parceiros/top_gloves.png', nome: 'TOP GLOVES' },
 	{ img: '/img/parceiros/bensaude.png', nome: 'BENSAÚDE' },
+	{ img: '/img/parceiros/rz medizintechnik.png', nome: 'RZ MEDIZINTECHNIK' },
+	{ img: '/img/parceiros/fujifilm.png', nome: 'FUJIFILM' },
+	{ img: '/img/parceiros/lifotronic.png', nome: 'LIFOTRONIC' },
+	{ img: '/img/parceiros/schiller medical.png', nome: 'SCHILLER MEDICAL' },
+	{ img: '/img/parceiros/sms.png', nome: 'SMS' },
+	{ img: '/img/parceiros/medtronic.png', nome: 'MEDTRONIC' },
+	{ img: '/img/parceiros/meril.png', nome: 'MERIL' },
 ];
 
 export default function Parceiros() {
